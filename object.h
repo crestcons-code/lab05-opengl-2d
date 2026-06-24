@@ -1,4 +1,4 @@
-#ifndef _OJBECT_H_
+#ifndef _OBJECT_H_
 #define _OBJECT_H_
 #include <iostream>
 #include "math.h"
