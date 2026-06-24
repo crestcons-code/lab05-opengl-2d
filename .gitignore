@@ -1,0 +1,8 @@
+# Compiled output
+*.exe
+*.o
+*.obj
+
+# Dev-C++ project files
+*.layout
+*.dev
